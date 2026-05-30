@@ -1,0 +1,9 @@
+{
+  "embedding_model": "local-hashing-384",
+  "embedding_dimension": 384,
+  "vector_database": "FAISS IndexFlatIP",
+  "distance": "inner_product_on_l2_normalized_vectors",
+  "chunk_count": 37,
+  "document_count": 34,
+  "created_at_unix": 1779992234
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "file": "knowledge_base/01_aurelion.md",
+    "source_title": "Zeus",
+    "source_url": "https://en.wikipedia.org/wiki/Zeus"
+  },
+  {
+    "file": "knowledge_base/02_serapha.md",
+    "source_title": "Hera",
+    "source_url": "https://en.wikipedia.org/wiki/Hera"
+  },
+  {
+    "file": "knowledge_base/03_marethon.md",
+    "source_title": "Poseidon",
+    "source_url": "https://en.wikipedia.org/wiki/Poseidon"
+  },
+  {
+    "file": "knowledge_base/04_veylora.md",
+    "source_title": "Athena",
+    "source_url": "https://en.wikipedia.org/wiki/Athena"
+  },
+  {
+    "file": "knowledge_base/05_solvaris.md",
+    "source_title": "Apollo",
+    "source_url": "https://en.wikipedia.org/wiki/Apollo"
+  },
+  {
+    "file": "knowledge_base/06_nyxara.md",
+    "source_title": "Artemis",
+    "source_url": "https://en.wikipedia.org/wiki/Artemis"
+  },
+  {
+    "file": "knowledge_base/07_dravok.md",
+    "source_title": "Ares",
+    "source_url": "https://en.wikipedia.org/wiki/Ares"
+  },
+  {
+    "file": "knowledge_base/08_elyndra.md",
+    "source_title": "Aphrodite",
+    "source_url": "https://en.wikipedia.org/wiki/Aphrodite"
+  },
+  {
+    "file": "knowledge_base/09_rhyven.md",
+    "source_title": "Hermes",
+    "source_url": "https://en.wikipedia.org/wiki/Hermes"
+  },
+  {
+    "file": "knowledge_base/10_thalessa.md",
+    "source_title": "Demeter",
+    "source_url": "https://en.wikipedia.org/wiki/Demeter"
+  },
+  {
+    "file": "knowledge_base/11_varion.md",
+    "source_title": "Dionysus",
+    "source_url": "https://en.wikipedia.org/wiki/Dionysus"
+  },
+  {
+    "file": "knowledge_base/12_morvane.md",
+    "source_title": "Hades",
+    "source_url": "https://en.wikipedia.org/wiki/Hades"
+  },
+  {
+    "file": "knowledge_base/13_kardun.md",
+    "source_title": "Hephaestus",
+    "source_url": "https://en.wikipedia.org/wiki/Hephaestus"
+  },
+  {
+    "file": "knowledge_base/14_liora.md",
+    "source_title": "Persephone",
+    "source_url": "https://en.wikipedia.org/wiki/Persephone"
+  },
+  {
+    "file": "knowledge_base/15_brennor.md",
+    "source_title": "Heracles",
+    "source_url": "https://en.wikipedia.org/wiki/Heracles"
+  },
+  {
+    "file": "knowledge_base/16_kaelor.md",
+    "source_title": "Achilles",
+    "source_url": "https://en.wikipedia.org/wiki/Achilles"
+  },
+  {
+    "file": "knowledge_base/17_orinth.md",
+    "source_title": "Odysseus",
+    "source_url": "https://en.wikipedia.org/wiki/Odysseus"
+  },
+  {
+    "file": "knowledge_base/18_jareth.md",
+    "source_title": "Jason",
+    "source_url": "https://en.wikipedia.org/wiki/Jason"
+  },
+  {
+    "file": "knowledge_base/19_starforged.md",
+    "source_title": "Argonauts",
+    "source_url": "https://en.wikipedia.org/wiki/Argonauts"
+  },
+  {
+    "file": "knowledge_base/20_gloomhorn.md",
+    "source_title": "Minotaur",
+    "source_url": "https://en.wikipedia.org/wiki/Minotaur"
+  },
+  {
+    "file": "knowledge_base/21_theron.md",
+    "source_title": "Theseus",
+    "source_url": "https://en.wikipedia.org/wiki/Theseus"
+  },
+  {
+    "file": "knowledge_base/22_veyssra.md",
+    "source_title": "Medusa",
+    "source_url": "https://en.wikipedia.org/wiki/Medusa"
+  },
+  {
+    "file": "knowledge_base/23_skyreaver.md",
+    "source_title": "Pegasus",
+    "source_url": "https://en.wikipedia.org/wiki/Pegasus"
+  },
+  {
+    "file": "knowledge_base/24_one_eyed_forgers.md",
+    "source_title": "Cyclopes",
+    "source_url": "https://en.wikipedia.org/wiki/Cyclopes"
+  },
+  {
+    "file": "knowledge_base/25_eldertides.md",
+    "source_title": "Titans",
+    "source_url": "https://en.wikipedia.org/wiki/Titans"
+  },
+  {
+    "file": "knowledge_base/26_kronivar.md",
+    "source_title": "Cronus",
+    "source_url": "https://en.wikipedia.org/wiki/Cronus"
+  },
+  {
+    "file": "knowledge_base/27_raelith.md",
+    "source_title": "Rhea (mythology)",
+    "source_url": "https://en.wikipedia.org/wiki/Rhea_(mythology)"
+  },
+  {
+    "file": "knowledge_base/28_emberon.md",
+    "source_title": "Prometheus",
+    "source_url": "https://en.wikipedia.org/wiki/Prometheus"
+  },
+  {
+    "file": "knowledge_base/29_pavara.md",
+    "source_title": "Pandora",
+    "source_url": "https://en.wikipedia.org/wiki/Pandora"
+  },
+  {
+    "file": "knowledge_base/30_siege_of_vaeloria.md",
+    "source_title": "Trojan War",
+    "source_url": "https://en.wikipedia.org/wiki/Trojan_War"
+  },
+  {
+    "file": "knowledge_base/31_the_iron_lay.md",
+    "source_title": "Iliad",
+    "source_url": "https://en.wikipedia.org/wiki/Iliad"
+  },
+  {
+    "file": "knowledge_base/32_the_sea_road_chronicle.md",
+    "source_title": "Odyssey",
+    "source_url": "https://en.wikipedia.org/wiki/Odyssey"
+  },
+  {
+    "file": "knowledge_base/33_highspire.md",
+    "source_title": "Mount Olympus",
+    "source_url": "https://en.wikipedia.org/wiki/Mount_Olympus"
+  }
+]
